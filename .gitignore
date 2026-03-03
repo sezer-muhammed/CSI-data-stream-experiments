@@ -1,0 +1,14 @@
+# Python .gitignore
+__pycache__/
+*.py[cod]
+
+# Data Files
+*.bin
+*.dat
+*.csv
+mock_csi_stream.bin
+
+# ENV
+.venv/
+venv/
+.env
